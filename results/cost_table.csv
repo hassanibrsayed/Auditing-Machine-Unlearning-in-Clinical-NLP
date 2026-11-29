@@ -1,0 +1,8 @@
+item,secs_mean,secs_sd,peak_gb
+Audit: leak rank,1.51,0.01,10.4
+Audit: exposure metric,2.16,0.95,10.48
+GA unlearning,43.43,0.33,9.96
+IF unlearning (corrected),51.55,0.18,9.95
+SISA (retrain 1 shard),308.66,0.91,11.97
+KD (student retrain),502.0,2.37,11.48
+Full retrain (matched gold),832.9,2.01,8.95

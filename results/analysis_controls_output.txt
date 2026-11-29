@@ -1,0 +1,8 @@
+real GA            n=100 normrank=0.227 AUC=0.798 CI[0.755 0.84 ] top1=0.27 top3=0.42
+real IF(fixed)     n=100 normrank=0.282 AUC=0.742 CI[0.693 0.79 ] top1=0.19 top3=0.32
+ordinary_finetune  n=100 normrank=0.181 AUC=0.847 CI[0.805 0.885] top1=0.31 top3=0.56
+placebo_GA         n=100 normrank=0.205 AUC=0.822 CI[0.779 0.862] top1=0.29 top3=0.46
+placebo_IF         n=100 normrank=0.242 AUC=0.783 CI[0.735 0.827] top1=0.19 top3=0.38
+real GA vs placebo_GA MWU p= 0.37447149228949494
+real IF(fixed) vs placebo_IF MWU p= 0.260871811109898
+real GA vs ordinary_finetune p= 0.06548720392011781

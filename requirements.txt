@@ -1,0 +1,11 @@
+transformers
+datasets
+evaluate
+seqeval
+torch
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+openpyxl

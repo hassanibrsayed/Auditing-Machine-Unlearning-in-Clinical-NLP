@@ -1,0 +1,151 @@
+doc_id,auto_entities,n_auto,capped_at_40
+1106,DIAGNOSIS: Bladder cancer; DIAGNOSIS: Bladder cancer; SYMPTOM: pain,3,False
+525,SYMPTOM: Revers; SYMPTOM: defect; DIAGNOSIS: pulmonary disease; DIAGNOSIS: Diabetes mellitus; DIAGNOSIS: coronary artery disease; SYMPTOM: shortness of; SYMPTOM: cough; MEDICATION: bronchodilator; SYMPTOM: pain; DIAGNOSIS: corona,10,False
+1356,MEDICATION: X; MEDICATION: yl; MEDICATION: ocaine; SYMPTOM: plaque; MEDICATION: Neosporin,5,False
+185,SYMPTOM: sore; SYMPTOM: swelling; SYMPTOM: shortness of; SYMPTOM: w; SYMPTOM: d,5,False
+253,DIAGNOSIS: Aden,1,False
+1851,SYMPTOM: painful; SYMPTOM: pain; SYMPTOM: chill; SYMPTOM: shortness of; SYMPTOM: tenderness; SYMPTOM: pati; SYMPTOM: pain; SYMPTOM: cite; SYMPTOM: open areas; SYMPTOM: infection; MEDICATION: lidocaine; MEDICATION: dex; MEDICATION: son,13,False
+366,MEDICATION: X; MEDICATION: ocaine; MEDICATION: ep,3,False
+1279,MEDICATION: contraceptive; SYMPTOM: calcifications; SYMPTOM: calci; SYMPTOM: fications; SYMPTOM: d; SYMPTOM: masses; SYMPTOM: calcifications; SYMPTOM: spot magnification; SYMPTOM: mass,9,False
+220,SYMPTOM: mass; SYMPTOM: enlarged; SYMPTOM: mass; SYMPTOM: tumor; SYMPTOM: mass; SYMPTOM: lace; DIAGNOSIS: '; DIAGNOSIS: divert; DIAGNOSIS: ulum,9,False
+1726,SYMPTOM: stable; DATE: six months,2,False
+758,SYMPTOM: dia; SYMPTOM: amp; SYMPTOM: symptoms; DIAGNOSIS: celia; SYMPTOM: symptoms; SYMPTOM: symptoms; SYMPTOM: bleeding; SYMPTOM: blurred; SYMPTOM: rash; SYMPTOM: it; SYMPTOM: GI; DIAGNOSIS: HP,12,False
+101,SYMPTOM: hypertension; SYMPTOM: hyper; SYMPTOM: cho; SYMPTOM: terol; DATE: a year and a half; SYMPTOM: he; SYMPTOM: tight; SYMPTOM: shortness of breath; SYMPTOM: cough; SYMPTOM: Cr; SYMPTOM: ohn's; SYMPTOM: swelling; SYMPTOM: acute distress; SYMPTOM: murmur; SYMPTOM: di; SYMPTOM: masses; SYMPTOM: organome; SYMPTOM: y; SYMPTOM: ed; SYMPTOM: ema; SYMPTOM: scar; SYMPTOM: sensory deficit,22,False
+350,MEDICATION: esthesia,1,False
+1504,DIAGNOSIS: Congenital heart; DIAGNOSIS: Congenital heart; SYMPTOM: able to feed well; MEDICATION: Nur; MEDICATION: n,5,False
+1437,SYMPTOM: congestion; SYMPTOM: fever; SYMPTOM: cough; SYMPTOM: congestion; SYMPTOM: irregular; SYMPTOM: cough; SYMPTOM: pauses; SYMPTOM: coughing; SYMPTOM: dia; SYMPTOM: regurgitate; MEDICATION: Simi; MEDICATION: c,12,False
+248,SYMPTOM: shortness; SYMPTOM: fatigue; MEDICATION: Card; MEDICATION: izem; MEDICATION: met; MEDICATION: oprolol; MEDICATION: hydra; MEDICATION: lazine; MEDICATION: labetalol; MEDICATION: hydro; MEDICATION: ia; MEDICATION: insulin,12,False
+833,DIAGNOSIS: ne; DIAGNOSIS: uroblastoma; DIAGNOSIS: ne; DIAGNOSIS: uro; DIAGNOSIS: bla; DIAGNOSIS: sto; DATE: 6 weeks old; SYMPTOM: N; DIAGNOSIS: ne; DIAGNOSIS: uroblastoma; MEDICATION: chemotherapy; MEDICATION: chemotherapy; MEDICATION: do; MEDICATION: x; MEDICATION: orub; MEDICATION: G-; MEDICATION: CSF; MEDICATION: chemotherapy; SYMPTOM: ne; SYMPTOM: ropenia; SYMPTOM: peeing; SYMPTOM: pooping; MEDICATION: flu; MEDICATION: conazole; SYMPTOM: thrush,25,True
+356,SYMPTOM: pain; SYMPTOM: bleeding; SYMPTOM: pain; SYMPTOM: d; SYMPTOM: d; SYMPTOM: pain; SYMPTOM: en; SYMPTOM: gement; DATE: 09/04/2007; DATE: 2 days; SYMPTOM: recovered; DATE: 09/05/2007; DATE: Monday; DATE: morning of; DATE: 09/06/2007,15,False
+1469,SYMPTOM: Swelling; MEDICATION: methotrexate; DIAGNOSIS: infection; SYMPTOM: ul; SYMPTOM: cerations; MEDICATION: methotrexate; SYMPTOM: mala; SYMPTOM: ul; DIAGNOSIS: arthritis; MEDICATION: methot; SYMPTOM: pain; MEDICATION: MEDICATIONS; MEDICATION: Pred; MEDICATION: nisone; MEDICATION: n; MEDICATION: Do; MEDICATION: calcium; MEDICATION: pen; MEDICATION: ici; MEDICATION: az; MEDICATION: athiop; MEDICATION: hydro; SYMPTOM: fatigue,23,True
+221,DIAGNOSIS: P; DIAGNOSIS: gran; DIAGNOSIS: granuloma; DIAGNOSIS: vascular malformation; DIAGNOSIS: vascular malformation; DIAGNOSIS: p; DIAGNOSIS: yo; DIAGNOSIS: granuloma; SYMPTOM: les; SYMPTOM: ion; DIAGNOSIS: p; DIAGNOSIS: yo; DIAGNOSIS: granuloma; DIAGNOSIS: vascular; DIAGNOSIS: p; DIAGNOSIS: yo; DIAGNOSIS: granuloma; DIAGNOSIS: p; DIAGNOSIS: yogenic granuloma,19,False
+425,SYMPTOM: work; DATE: 9 days ago; SYMPTOM: eating normal; MEDICATION: vaporizer; SYMPTOM: cough; DATE: Two days ago; MEDICATION: X; MEDICATION: openex; SYMPTOM: congestion; SYMPTOM: work of breathing; SYMPTOM: gag; SYMPTOM: emesis; SYMPTOM: coughing,13,False
+782,,0,False
+223,SYMPTOM: nausea; SYMPTOM: fever; MEDICATION: Hydrochlorothiazide; MEDICATION: Li; MEDICATION: sin; MEDICATION: opril,6,False
+1361,MEDICATION: Optiray; SYMPTOM: per; SYMPTOM: rdial; SYMPTOM: patent; SYMPTOM: p,5,False
+190,MEDICATION: se; MEDICATION: se; MEDICATION: vo; MEDICATION: fl; MEDICATION: ura; MEDICATION: ne; MEDICATION: prop; MEDICATION: of; MEDICATION: lidocaine; SYMPTOM: deviation; SYMPTOM: cardiac; SYMPTOM: lsations; SYMPTOM: collapse; SYMPTOM: m,14,False
+770,MEDICATION: Dem; MEDICATION: ero; SYMPTOM: obscured; SYMPTOM: stool; SYMPTOM: divert; SYMPTOM: icular changes,6,False
+182,SYMPTOM: mass; SYMPTOM: mass; SYMPTOM: mass; SYMPTOM: nodule; SYMPTOM: nodule; MEDICATION: lidocaine; MEDICATION: ep,7,False
+465,SYMPTOM: dil; SYMPTOM: dil; MEDICATION: Pit; MEDICATION: oc; SYMPTOM: dil,5,False
+987,SYMPTOM: heart; SYMPTOM: murmurs; SYMPTOM: swelling; SYMPTOM: alert; DIAGNOSIS: Diabetes; MEDICATION: insulin; MEDICATION: Co; MEDICATION: uma; MEDICATION: din,9,False
+1908,MEDICATION: Betadine; MEDICATION: Xylocaine; SYMPTOM: enlarged,3,False
+517,SYMPTOM: pain; MEDICATION: Lex; MEDICATION: apro; SYMPTOM: short; SYMPTOM: pain; SYMPTOM: spasm; SYMPTOM: tenderness; SYMPTOM: non; SYMPTOM: traumatic,9,False
+417,DIAGNOSIS: sebace; SYMPTOM: cyst; SYMPTOM: Abs; SYMPTOM: foreign; SYMPTOM: cyst; SYMPTOM: mass; SYMPTOM: cyst; MEDICATION: Betadine solution; SYMPTOM: les; SYMPTOM: ion; SYMPTOM: les; SYMPTOM: ion; SYMPTOM: scar,13,False
+1063,SYMPTOM: zziness; SYMPTOM: Hyper; SYMPTOM: sinus rhythm; DATE: 09/05/2007; SYMPTOM: pain; DATE: 09; DATE: 05/2007; MEDICATION: Medication; MEDICATION: ben; MEDICATION: az; MEDICATION: epril; MEDICATION: Norvasc; DIAGNOSIS: Sick,13,False
+628,MEDICATION: se; MEDICATION: prop; MEDICATION: of; MEDICATION: se; SYMPTOM: full sensation,5,False
+384,,0,False
+642,DIAGNOSIS: cy; SYMPTOM: Cho; SYMPTOM: lit; SYMPTOM: hia; SYMPTOM: Cho; SYMPTOM: lit; SYMPTOM: hia; SYMPTOM: cy; MEDICATION: Marcaine; MEDICATION: lid; SYMPTOM: ad; SYMPTOM: hesion; SYMPTOM: cy; SYMPTOM: ad; SYMPTOM: hesion; SYMPTOM: b; SYMPTOM: loating; SYMPTOM: attacks; SYMPTOM: pain; SYMPTOM: cho,20,False
+1299,SYMPTOM: fullness; MEDICATION: MEDICATIONS; MEDICATION: Fe; MEDICATION: vera; MEDICATION: pa; MEDICATION: mi; MEDICATION: D; MEDICATION: ya; MEDICATION: zi; MEDICATION: de; MEDICATION: H; MEDICATION: y; MEDICATION: za; MEDICATION: ar; MEDICATION: g; MEDICATION: ly; MEDICATION: bu; MEDICATION: met; MEDICATION: form; MEDICATION: mC; SYMPTOM: uptake; SYMPTOM: H; SYMPTOM: is; SYMPTOM: che; SYMPTOM: mia; SYMPTOM: ob; DIAGNOSIS: CAD; SYMPTOM: tensive; DIAGNOSIS: cardiomyopathy,29,False
+381,SYMPTOM: spec,1,False
+230,SYMPTOM: sleep; SYMPTOM: s; SYMPTOM: nor; SYMPTOM: apnea; SYMPTOM: coughing; SYMPTOM: no; SYMPTOM: cturia; SYMPTOM: sleepiness; SYMPTOM: short,9,False
+1880,SYMPTOM: seizure; SYMPTOM: purpura; SYMPTOM: protein; DIAGNOSIS: col; DIAGNOSIS: lagen vascular diseases; MEDICATION: Mobic; SYMPTOM: pain; SYMPTOM: tired; SYMPTOM: seizure; SYMPTOM: stiff; SYMPTOM: rash; SYMPTOM: rash; SYMPTOM: swelling; SYMPTOM: tenderness; SYMPTOM: swelling; SYMPTOM: flexion contracture,16,False
+732,SYMPTOM: pain; DATE: 3; DATE: 4 days ago; MEDICATION: antibiotics; MEDICATION: Cipro; MEDICATION: Flag; SYMPTOM: nausea; SYMPTOM: ob; SYMPTOM: sti; SYMPTOM: pation; SYMPTOM: bowel; DATE: two; SYMPTOM: red; DATE: 5 years; SYMPTOM: fevers; SYMPTOM: chills; SYMPTOM: ja; SYMPTOM: und; SYMPTOM: weight; SYMPTOM: control; SYMPTOM: us rhythm; MEDICATION: met; MEDICATION: op; MEDICATION: rolol; MEDICATION: n,25,False
+1672,DATE: 09/16/2007; DIAGNOSIS: phimos; SYMPTOM: bleeding; SYMPTOM: recovery; SYMPTOM: pain; SYMPTOM: ad; SYMPTOM: hesion; MEDICATION: antibiotic; DIAGNOSIS: phimos,9,False
+1472,DIAGNOSIS: ad; SYMPTOM: hesive; SYMPTOM: Cyst; SYMPTOM: cy,4,False
+1080,DIAGNOSIS: respiratory failure; SYMPTOM: respiratory distress; SYMPTOM: H; SYMPTOM: yp; SYMPTOM: ox; SYMPTOM: atele; DIAGNOSIS: cta; DIAGNOSIS: respiratory; SYMPTOM: atele; SYMPTOM: Cl; SYMPTOM: ots; SYMPTOM: ob; SYMPTOM: ob; MEDICATION: mor; DATE: 09/04/03; DIAGNOSIS: trauma; SYMPTOM: respiratory; DIAGNOSIS: distress; SYMPTOM: atele; DIAGNOSIS: cta; SYMPTOM: sis; SYMPTOM: para; MEDICATION: tic,23,False
+1598,DIAGNOSIS: obstructive pulmonary disease; DIAGNOSIS: respiratory failure; DIAGNOSIS: atrial fibrillation; MEDICATION: Co; MEDICATION: umadin; DIAGNOSIS: Mit; SYMPTOM: Anxiety; SYMPTOM: shortness of breath; SYMPTOM: pain; SYMPTOM: fever; SYMPTOM: cough; SYMPTOM: utum; MEDICATION: antibiotics; MEDICATION: Ave; MEDICATION: lox; MEDICATION: ste; MEDICATION: prednisolone; MEDICATION: treatments; MEDICATION: al; MEDICATION: bu; MEDICATION: Ipratropium; MEDICATION: bro; MEDICATION: od; MEDICATION: tor therapy; MEDICATION: theophy; MEDICATION: Coumadin; DIAGNOSIS: at; DATE: the; DATE: third day; DATE: admission; DIAGNOSIS: respiratory failure; MEDICATION: -; MEDICATION: P; MEDICATION: pasm; MEDICATION: ste; MEDICATION: Prednisolone,36,True
+991,SYMPTOM: pain; SYMPTOM: pain; SYMPTOM: ST-segment; SYMPTOM: flattening; SYMPTOM: pain; DIAGNOSIS: at; DIAGNOSIS: her; DIAGNOSIS: osclerotic; DIAGNOSIS: disease; DIAGNOSIS: p,10,True
+1579,SYMPTOM: feeling well; SYMPTOM: sick; SYMPTOM: bodyache; SYMPTOM: sore; SYMPTOM: cough; SYMPTOM: cough; SYMPTOM: chill; SYMPTOM: dia; SYMPTOM: sleeping; MEDICATION: Ke; MEDICATION: flex; SYMPTOM: er; SYMPTOM: ythema; SYMPTOM: moist; SYMPTOM: soft; SYMPTOM: pp; SYMPTOM: l; SYMPTOM: coarse; SYMPTOM: rhonchi; SYMPTOM: consolidation; SYMPTOM: fever; SYMPTOM: symptoms,22,False
+797,SYMPTOM: foreign body; MEDICATION: antibiotics,2,False
+1767,SYMPTOM: Bun; SYMPTOM: ion; SYMPTOM: Bun; SYMPTOM: Art; SYMPTOM: op; SYMPTOM: lasty; DIAGNOSIS: bun; SYMPTOM: symptoms; MEDICATION: Marc,9,False
+522,SYMPTOM: pain; SYMPTOM: at; SYMPTOM: at; SYMPTOM: at; SYMPTOM: fracture; SYMPTOM: thickening,6,False
+1871,DIAGNOSIS: Adenocarcinoma; DIAGNOSIS: Adenocarcinoma; SYMPTOM: bleeding; SYMPTOM: injury; MEDICATION: Betadine solutions,5,False
+1855,DIAGNOSIS: problems; DIAGNOSIS: dental disease; MEDICATION: Oxy; MEDICATION: Con; MEDICATION: Vicod; SYMPTOM: pain; SYMPTOM: pain; MEDICATION: medicines; SYMPTOM: fever; SYMPTOM: fatigue; SYMPTOM: pain; SYMPTOM: sore; SYMPTOM: difficulty; SYMPTOM: shortness of breath; SYMPTOM: nausea; SYMPTOM: vomiting,16,True
+1883,SYMPTOM: air; DATE: later this week,2,False
+1202,MEDICATION: general anesthesia,1,False
+1348,SYMPTOM: les; SYMPTOM: ion; SYMPTOM: neo; SYMPTOM: asm; SYMPTOM: neo; SYMPTOM: les; SYMPTOM: ion; SYMPTOM: neo; SYMPTOM: m; SYMPTOM: neo; MEDICATION: lidoca,11,False
+419,MEDICATION: Marc; SYMPTOM: pain,2,False
+131,SYMPTOM: headaches; MEDICATION: Dos; SYMPTOM: tumor,3,False
+986,MEDICATION: insulin; DIAGNOSIS: gastritis; DIAGNOSIS: inflammatory; MEDICATION: Econopred; MEDICATION: penici; SYMPTOM: scler; SYMPTOM: hyperemia; SYMPTOM: healthy; SYMPTOM: mac; SYMPTOM: flat; SYMPTOM: flat,11,False
+1651,DIAGNOSIS: Organic brain syndrome; DIAGNOSIS: multiple myelo; DIAGNOSIS: multiple my; SYMPTOM: de; SYMPTOM: hydrated; DIAGNOSIS: organic brain syndrome; DIAGNOSIS: multiple my; DIAGNOSIS: multiple,8,False
+883,DIAGNOSIS: type II diabetes mellit; MEDICATION: Dobutam; MEDICATION: dobu; MEDICATION: tam; MEDICATION: At; MEDICATION: rop; MEDICATION: dobutamine; SYMPTOM: J-junctional depression; SYMPTOM: ST segments; MEDICATION: do; MEDICATION: butamine; SYMPTOM: ischemic ST segment changes; MEDICATION: dobutamine; MEDICATION: fusion; MEDICATION: Dobutamine infusion; MEDICATION: dobu; MEDICATION: tam; SYMPTOM: is,18,False
+845,SYMPTOM: fever; SYMPTOM: weight; SYMPTOM: blur; SYMPTOM: double; SYMPTOM: d; SYMPTOM: dysarth; SYMPTOM: hem; SYMPTOM: hem; SYMPTOM: sory; SYMPTOM: stiff; SYMPTOM: d; SYMPTOM: ys; SYMPTOM: p; SYMPTOM: nea; SYMPTOM: d; SYMPTOM: short; SYMPTOM: ness of; SYMPTOM: d; SYMPTOM: rash,19,False
+1508,MEDICATION: An; MEDICATION: ce; SYMPTOM: defect,3,False
+595,DIAGNOSIS: Respiratory; DIAGNOSIS: Respiratory,2,False
+1272,SYMPTOM: l occlusion; SYMPTOM: l masses; SYMPTOM: cyst; SYMPTOM: adhesion; SYMPTOM: lesions,5,False
+1867,SYMPTOM: Hyper; SYMPTOM: phy; SYMPTOM: Ser; SYMPTOM: fluid,4,False
+1799,SYMPTOM: distance vision; SYMPTOM: print; SYMPTOM: distance vision; SYMPTOM: near vision; SYMPTOM: as; SYMPTOM: atism; DIAGNOSIS: Pity; MEDICATION: Well; MEDICATION: bu; MEDICATION: trin; MEDICATION: Ritalin; MEDICATION: hydroch; MEDICATION: loroth; MEDICATION: iazide; MEDICATION: V; MEDICATION: yt; MEDICATION: orin; MEDICATION: as,18,False
+1061,DIAGNOSIS: Cho; DIAGNOSIS: Cho; DIAGNOSIS: gang; DIAGNOSIS: cho; DIAGNOSIS: cy; DIAGNOSIS: Cho; MEDICATION: Vic,7,False
+98,SYMPTOM: Carious teeth; SYMPTOM: abs; SYMPTOM: teeth; SYMPTOM: abs; SYMPTOM: absces; DATE: 03/04/10; SYMPTOM: swelling; SYMPTOM: ious teeth; SYMPTOM: abs; SYMPTOM: abs; MEDICATION: general anesthesia; MEDICATION: local an; MEDICATION: hetic; MEDICATION: lidocaine; MEDICATION: Marcaine,15,False
+1727,SYMPTOM: mass; SYMPTOM: lesion; SYMPTOM: les; SYMPTOM: ion; SYMPTOM: cystic appearing; SYMPTOM: les; SYMPTOM: ion; SYMPTOM: mixed; SYMPTOM: tumor; SYMPTOM: mass; SYMPTOM: lesions; SYMPTOM: en; SYMPTOM: lar; SYMPTOM: gement; SYMPTOM: en; SYMPTOM: lar; SYMPTOM: gement; SYMPTOM: nod; SYMPTOM: al enlargement,19,False
+870,DIAGNOSIS: papillary serous carcinoma; MEDICATION: pl; MEDICATION: chemotherapy; SYMPTOM: numbness; SYMPTOM: numbness; SYMPTOM: tingling; SYMPTOM: shortness of; SYMPTOM: hem; SYMPTOM: che; SYMPTOM: d; DIAGNOSIS: mole; SYMPTOM: opathy; SYMPTOM: cy; SYMPTOM: clubbing; SYMPTOM: focal deficit; SYMPTOM: masses; DATE: /28/08,17,False
+746,MEDICATION: hetic; MEDICATION: Betadine; MEDICATION: lidoca; MEDICATION: ep,4,False
+346,DIAGNOSIS: Cho; DIAGNOSIS: lecystitis; DIAGNOSIS: cholelit; DIAGNOSIS: Cholecystitis; DIAGNOSIS: cho; MEDICATION: IV; MEDICATION: An; MEDICATION: cef,8,False
+1318,SYMPTOM: awoke; SYMPTOM: sleep; SYMPTOM: headache; SYMPTOM: headache; SYMPTOM: nauseated; SYMPTOM: vomit; SYMPTOM: vomiting; SYMPTOM: stiff; SYMPTOM: collapsed; SYMPTOM: weak; MEDICATION: Contraceptive; MEDICATION: pill; SYMPTOM: So; SYMPTOM: keep awake; SYMPTOM: pain; SYMPTOM: stiff; SYMPTOM: pa; SYMPTOM: pilledema; SYMPTOM: LLE; SYMPTOM: weakness; SYMPTOM: weakness,21,False
+1582,SYMPTOM: fall,1,True
+310,DIAGNOSIS: heart; SYMPTOM: shortness of breath; SYMPTOM: pal; DIAGNOSIS: heart failure; DIAGNOSIS: corona; MEDICATION: Cl; MEDICATION: oni; MEDICATION: dine; MEDICATION: as; MEDICATION: rin; MEDICATION: hydralazine; SYMPTOM: pallor,12,False
+841,SYMPTOM: Fullness; SYMPTOM: pain; SYMPTOM: pain; SYMPTOM: fullness,4,False
+1528,SYMPTOM: disc; SYMPTOM: iccation; SYMPTOM: disc; SYMPTOM: disc; SYMPTOM: flat; SYMPTOM: art; SYMPTOM: loss; SYMPTOM: disc space height; SYMPTOM: bulging; SYMPTOM: ra; SYMPTOM: imp; SYMPTOM: ingement; SYMPTOM: disc; SYMPTOM: loss; SYMPTOM: height,15,True
+50,SYMPTOM: sp; SYMPTOM: art; DIAGNOSIS: osis,3,False
+1157,SYMPTOM: pain; SYMPTOM: nodules; DIAGNOSIS: hernia; SYMPTOM: dil; SYMPTOM: ated; SYMPTOM: foci of air; SYMPTOM: soft tissue stranding; SYMPTOM: free fluid; SYMPTOM: l; SYMPTOM: ym; DIAGNOSIS: pha; DIAGNOSIS: den; SYMPTOM: opa; SYMPTOM: thy; SYMPTOM: bony; SYMPTOM: abnormalities; DIAGNOSIS: os; DIAGNOSIS: te; DIAGNOSIS: ob; SYMPTOM: lastic; DIAGNOSIS: os; SYMPTOM: oper; SYMPTOM: changes; SYMPTOM: nodules,24,False
+1935,DIAGNOSIS: at; MEDICATION: Co; SYMPTOM: shortness of; SYMPTOM: pain; SYMPTOM: er; SYMPTOM: ythe; SYMPTOM: ma; SYMPTOM: soft; DIAGNOSIS: at; DIAGNOSIS: brillation,10,False
+1329,DIAGNOSIS: spinal stenosis; SYMPTOM: her; SYMPTOM: ted; SYMPTOM: nucleus pulp; SYMPTOM: spinal; DIAGNOSIS: ste; SYMPTOM: nosis; SYMPTOM: her; SYMPTOM: nia; SYMPTOM: ted; SYMPTOM: nucleus pulposus,11,False
+932,SYMPTOM: bun; SYMPTOM: ion def; DIAGNOSIS: Charcot-Marie tooth disease; MEDICATION: Webril; MEDICATION: lid; MEDICATION: ine plain; MEDICATION: Marcaine plain,7,False
+983,MEDICATION: povidone iodine; MEDICATION: lid; MEDICATION: Go,3,False
+1980,SYMPTOM: BLOOD; DATE: 08/14/03; SYMPTOM: en; SYMPTOM: pped; SYMPTOM: ions,5,False
+1373,DIAGNOSIS: At; SYMPTOM: thrombus; SYMPTOM: th; SYMPTOM: rombus; MEDICATION: Loveno; MEDICATION: fen; MEDICATION: tanyl; SYMPTOM: shock; SYMPTOM: s; SYMPTOM: sinus rhythm; DIAGNOSIS: at; DIAGNOSIS: fibrillation,12,False
+553,,0,False
+1515,SYMPTOM: HM; SYMPTOM: headache; SYMPTOM: vomiting; DATE: 2 years; SYMPTOM: headache; SYMPTOM: awake; SYMPTOM: pinworm; DATE: /93; SYMPTOM: awoke; SYMPTOM: screaming; SYMPTOM: tonic-clonic type movements; SYMPTOM: mass; MEDICATION: Phenytoin; DATE: 37.5 weeks gestation,14,False
+1188,DIAGNOSIS: injury; DATE: past year; DIAGNOSIS: injury; SYMPTOM: fractures; SYMPTOM: defect; SYMPTOM: pain; SYMPTOM: shortness of breath,7,False
+610,SYMPTOM: airways; DIAGNOSIS: allergic rhinitis; MEDICATION: cepha; MEDICATION: lexin; DATE: week; DATE: one day after; SYMPTOM: pain; SYMPTOM: pain; MEDICATION: antibiotic; DATE: 5 days; SYMPTOM: tenderness; SYMPTOM: dil; SYMPTOM: ation; SYMPTOM: small bow; SYMPTOM: loops; DIAGNOSIS: gas; DIAGNOSIS: itis; MEDICATION: antibiotic; MEDICATION: Vic; MEDICATION: ph,20,True
+1014,SYMPTOM: mass; SYMPTOM: mass; SYMPTOM: fluid; SYMPTOM: aden; SYMPTOM: diverticula; SYMPTOM: diverticuli; SYMPTOM: de; SYMPTOM: erative changes; SYMPTOM: mass,9,False
+849,,0,False
+1830,SYMPTOM: ga; DIAGNOSIS: hydrocephalus; DATE: June; DATE: 2008; SYMPTOM: headache; SYMPTOM: pain; MEDICATION: Pl; MEDICATION: met; MEDICATION: op; MEDICATION: Z; MEDICATION: Det,11,False
+1366,DATE: 12/11/06,1,False
+1664,SYMPTOM: pain; SYMPTOM: symptoms; SYMPTOM: degen; SYMPTOM: erative changes; SYMPTOM: progression of disease; DATE: 2005; SYMPTOM: pain; SYMPTOM: pain; SYMPTOM: pain; SYMPTOM: weight,10,True
+89,DIAGNOSIS: Sq; DIAGNOSIS: uamous cell carcinoma; DIAGNOSIS: Sq; DIAGNOSIS: uamous cell carcinoma; MEDICATION: Betadine; SYMPTOM: tumor,6,False
+1847,MEDICATION: Z; MEDICATION: yrtec; MEDICATION: hydrocodone; SYMPTOM: pain; SYMPTOM: LE; DIAGNOSIS: back; SYMPTOM: pain; SYMPTOM: radiating symptoms; SYMPTOM: pain; SYMPTOM: spasm; SYMPTOM: spasm; SYMPTOM: pain; MEDICATION: Lid; SYMPTOM: symptoms,14,True
+467,SYMPTOM: pain; SYMPTOM: complaining; DATE: A; DATE: couple of days ago; SYMPTOM: drainage; SYMPTOM: sore; SYMPTOM: headache; SYMPTOM: St; SYMPTOM: p; SYMPTOM: shortness of breath; SYMPTOM: w; SYMPTOM: hee; SYMPTOM: vomiting; SYMPTOM: dia; SYMPTOM: alert; SYMPTOM: M; SYMPTOM: lent; SYMPTOM: ions; SYMPTOM: er; SYMPTOM: ma; MEDICATION: Ce; MEDICATION: ft; MEDICATION: Ciprodex,23,False
+822,DIAGNOSIS: Type II diabetes mellit; SYMPTOM: Hyper; DIAGNOSIS: reflux; SYMPTOM: Enter; SYMPTOM: Respiratory; DIAGNOSIS: diabetes mellitus; MEDICATION: MEDICATIONS; SYMPTOM: Paradox swish; MEDICATION: Digoxin; MEDICATION: Theophylline; MEDICATION: Prozac; MEDICATION: Lasix; MEDICATION: insulin; MEDICATION: At; MEDICATION: Li; MEDICATION: sin; MEDICATION: opril; MEDICATION: Magnesium oxide; MEDICATION: Metoprolol; MEDICATION: Nitroglycerin; MEDICATION: Zegerid; MEDICATION: Simvastatin; SYMPTOM: headache; SYMPTOM: blurred vision; SYMPTOM: pain; SYMPTOM: shortness; SYMPTOM: nausea,27,False
+1637,SYMPTOM: cend; SYMPTOM: test; SYMPTOM: test; MEDICATION: inhalational anesthetic; MEDICATION: crystalloid; SYMPTOM: escended,6,False
+1156,DIAGNOSIS: Pneumatosis coli; DATE: 10/27/07; SYMPTOM: weakness; SYMPTOM: tiredness; SYMPTOM: nausea; SYMPTOM: vomiting; SYMPTOM: pneumonia; SYMPTOM: ulcer; DIAGNOSIS: pneumatosis; DIAGNOSIS: is; DIAGNOSIS: chemic colitis; SYMPTOM: hydro; DIAGNOSIS: neph; SYMPTOM: rosis; SYMPTOM: flatus; SYMPTOM: pain; SYMPTOM: d; SYMPTOM: yspneic; SYMPTOM: difficulty breathing,19,True
+83,DIAGNOSIS: Ho; SYMPTOM: mass; SYMPTOM: mass; SYMPTOM: mass; SYMPTOM: mass; MEDICATION: antibiotics; SYMPTOM: mass; DIAGNOSIS: abs; SYMPTOM: loose structures,9,False
+74,,0,False
+1954,SYMPTOM: pain; SYMPTOM: masses; SYMPTOM: tor; SYMPTOM: sion,4,False
+1204,SYMPTOM: g; SYMPTOM: lobus sensation; SYMPTOM: coughing; SYMPTOM: upright; MEDICATION: barium; DIAGNOSIS: diverticulum,6,False
+547,MEDICATION: Fentanyl; MEDICATION: lid,2,False
+1991,DIAGNOSIS: h; DIAGNOSIS: yp; DIAGNOSIS: othyroid; DIAGNOSIS: Pa; DIAGNOSIS: llary carcinoma; DIAGNOSIS: Diabetes; SYMPTOM: fatigue; SYMPTOM: well; SYMPTOM: wakes up; SYMPTOM: refreshed; SYMPTOM: symptoms; DIAGNOSIS: thyroid excess; SYMPTOM: temperature; SYMPTOM: pal; SYMPTOM: tremor; SYMPTOM: hyperdefecation; SYMPTOM: muscle weakness; MEDICATION: Levothyrox; SYMPTOM: poly; SYMPTOM: polydipsia; SYMPTOM: fever; SYMPTOM: chill; SYMPTOM: sweat; SYMPTOM: con; SYMPTOM: on; SYMPTOM: lightheaded; SYMPTOM: shortness of breath; SYMPTOM: difficulty; SYMPTOM: or; SYMPTOM: thopnea; SYMPTOM: d; SYMPTOM: yspnea,32,False
+1628,DIAGNOSIS: COP; DATE: March 2004; DIAGNOSIS: psychiatric problems; SYMPTOM: short; SYMPTOM: breath; DIAGNOSIS: pulmonary; SYMPTOM: cough; SYMPTOM: sp; SYMPTOM: fever; MEDICATION: medications; SYMPTOM: er; SYMPTOM: matous; SYMPTOM: ed; SYMPTOM: ema; SYMPTOM: tou; SYMPTOM: ed,16,False
+1183,MEDICATION: Dem; SYMPTOM: nod; SYMPTOM: ure; SYMPTOM: tumor; SYMPTOM: ul; SYMPTOM: divert,6,False
+1575,DIAGNOSIS: Car; DIAGNOSIS: cinoma; MEDICATION: general an; SYMPTOM: tumor; SYMPTOM: mass; SYMPTOM: lesions; MEDICATION: Betadine; SYMPTOM: mass,8,False
+493,DIAGNOSIS: ES; MEDICATION: ni; MEDICATION: tro; MEDICATION: glycerin; SYMPTOM: pain; SYMPTOM: shortness of breath; SYMPTOM: dia; SYMPTOM: hem; SYMPTOM: d; DIAGNOSIS: Diabetes; DIAGNOSIS: litus; SYMPTOM: fist; SYMPTOM: ula; MEDICATION: Met,14,False
+1246,DIAGNOSIS: men; MEDICATION: general anesthesia; MEDICATION: Marcaine,3,False
+659,SYMPTOM: Void; SYMPTOM: headache; SYMPTOM: ache; DIAGNOSIS: sick; SYMPTOM: le cell; MEDICATION: TY; MEDICATION: LENOL; MEDICATION: mor; MEDICATION: phine; SYMPTOM: pain,10,False
+1491,DATE: /26/; DIAGNOSIS: ap; DIAGNOSIS: hasia; DIAGNOSIS: aphas; DIAGNOSIS: has; MEDICATION: medications,6,False
+596,SYMPTOM: fever; SYMPTOM: chill; SYMPTOM: sweat; SYMPTOM: weight; SYMPTOM: visual symptoms; SYMPTOM: difficulties; SYMPTOM: rhinitis; SYMPTOM: sore; SYMPTOM: pal; SYMPTOM: or; SYMPTOM: thopnea; SYMPTOM: d; SYMPTOM: d; SYMPTOM: yspnea; SYMPTOM: w; SYMPTOM: heezing; SYMPTOM: hem; SYMPTOM: d; SYMPTOM: myalgias; SYMPTOM: arthralgia; SYMPTOM: abnormalities; SYMPTOM: headache; SYMPTOM: seizures; SYMPTOM: numb; SYMPTOM: tingling; SYMPTOM: mood; SYMPTOM: urination; SYMPTOM: rashes,28,False
+22,SYMPTOM: hypertension; SYMPTOM: shortness of breath; MEDICATION: Top; MEDICATION: amax; MEDICATION: Z; MEDICATION: oloft; MEDICATION: Abilify; MEDICATION: Mo; MEDICATION: trin; SYMPTOM: obe; SYMPTOM: ed; SYMPTOM: ema; SYMPTOM: clubbing; SYMPTOM: cyano,14,False
+809,SYMPTOM: shortness of breath; SYMPTOM: d; SYMPTOM: yspnea; SYMPTOM: ul; MEDICATION: mor; MEDICATION: phine; SYMPTOM: hypotension,7,False
+624,DIAGNOSIS: blood loss; MEDICATION: fluids,2,False
+349,DIAGNOSIS: Left pleural e; DIAGNOSIS: usion; MEDICATION: Xylocaine; SYMPTOM: dizzy; DIAGNOSIS: pl; DIAGNOSIS: eural,6,False
+1062,SYMPTOM: tear; SYMPTOM: tear; MEDICATION: inter; MEDICATION: lene; DIAGNOSIS: obese; SYMPTOM: pain; SYMPTOM: rot; SYMPTOM: tear,8,False
+1949,SYMPTOM: seizure; SYMPTOM: ep; DIAGNOSIS: ile; SYMPTOM: psy; SYMPTOM: seizures; SYMPTOM: well; SYMPTOM: seizure; SYMPTOM: stable; SYMPTOM: let; SYMPTOM: hargic; SYMPTOM: vomiting; SYMPTOM: vomiting; MEDICATION: medication; SYMPTOM: wake up; SYMPTOM: awake; SYMPTOM: n; SYMPTOM: feisty; SYMPTOM: seizure,18,True
+1614,SYMPTOM: Foreign; SYMPTOM: foreign; MEDICATION: esthesia; SYMPTOM: crepitation; SYMPTOM: foreign filling substance; SYMPTOM: foreign; SYMPTOM: foreign body,7,False
+1336,SYMPTOM: nodule; DIAGNOSIS: thyroid; DIAGNOSIS: carcinoma; SYMPTOM: hoarse; DIAGNOSIS: thyroid; DIAGNOSIS: cinoma; DIAGNOSIS: thyroid carcinoma; MEDICATION: general anesthesia,8,False
+404,SYMPTOM: doing well; DATE: 2; SYMPTOM: gag; SYMPTOM: vomiting; SYMPTOM: en; SYMPTOM: de; SYMPTOM: bleeding; SYMPTOM: fresh blood; SYMPTOM: hyper; MEDICATION: Al; MEDICATION: Pu; MEDICATION: MiraLax; SYMPTOM: stool,13,False
+1571,,0,False
+238,SYMPTOM: pain; DIAGNOSIS: ur; DIAGNOSIS: ina; DIAGNOSIS: infection; MEDICATION: ci; MEDICATION: pro; MEDICATION: fl; MEDICATION: oxac; DATE: 06; DATE: 1975; SYMPTOM: dia; SYMPTOM: rrhea; SYMPTOM: infections; SYMPTOM: symptoms; DATE: four months; SYMPTOM: urination; DIAGNOSIS: kidney; SYMPTOM: stones; SYMPTOM: symptoms,19,True
+1644,SYMPTOM: abnormal; SYMPTOM: as; SYMPTOM: ym; SYMPTOM: metry; SYMPTOM: def; SYMPTOM: ormity; SYMPTOM: def; SYMPTOM: mity; SYMPTOM: thy; SYMPTOM: romegaly; SYMPTOM: masses; SYMPTOM: pulsations; SYMPTOM: edema; SYMPTOM: ambula; SYMPTOM: of motion; SYMPTOM: pain; SYMPTOM: def; SYMPTOM: clear; SYMPTOM: rash,19,False
+692,DIAGNOSIS: iter; SYMPTOM: symptoms; DIAGNOSIS: goiter; SYMPTOM: com; DIAGNOSIS: pressive symptoms; SYMPTOM: nodules; DIAGNOSIS: goiter; SYMPTOM: com; DIAGNOSIS: pressive symptoms; SYMPTOM: nodules; MEDICATION: general anesthesia; MEDICATION: lidocaine,12,False
+680,SYMPTOM: pain; SYMPTOM: swelling; SYMPTOM: to; SYMPTOM: crawl; SYMPTOM: knee; SYMPTOM: able; SYMPTOM: walk; SYMPTOM: pain; SYMPTOM: worse; MEDICATION: pain; SYMPTOM: instability,11,False
+1452,SYMPTOM: Headache,1,False
+1629,MEDICATION: general anesthesia; SYMPTOM: Ca; SYMPTOM: vi; MEDICATION: general an; MEDICATION: hetic; SYMPTOM: caries; SYMPTOM: lesions; SYMPTOM: car; SYMPTOM: caries; SYMPTOM: pulp; MEDICATION: fe; MEDICATION: sulfate; MEDICATION: zinc,13,False
+1519,SYMPTOM: pain; SYMPTOM: stone; SYMPTOM: obstruction; SYMPTOM: hydro; SYMPTOM: ur; SYMPTOM: calcification; SYMPTOM: en; SYMPTOM: largement; SYMPTOM: stranding; SYMPTOM: per; SYMPTOM: lonic inflammatory process; SYMPTOM: fluid; SYMPTOM: aden; SYMPTOM: fluid; SYMPTOM: renal stone; SYMPTOM: calcification; SYMPTOM: ph,17,False
+1304,DATE: before; SYMPTOM: homicidal; SYMPTOM: psychotic condition; SYMPTOM: symptoms; SYMPTOM: auditory; SYMPTOM: visual hallucinations; SYMPTOM: paranoid; MEDICATION: L; MEDICATION: Cl; MEDICATION: ozaril; MEDICATION: Ri; MEDICATION: sper; MEDICATION: lithium; MEDICATION: Depakote; MEDICATION: Cl; MEDICATION: ozaril; MEDICATION: Ri; MEDICATION: sperdal,18,True
+704,SYMPTOM: Ph; SYMPTOM: detachment; DATE: 2005; SYMPTOM: silicone oil; SYMPTOM: silicon; DIAGNOSIS: cat; DIAGNOSIS: ct; SYMPTOM: cat; SYMPTOM: ct,9,False
+911,SYMPTOM: hammering; DATE: 1 day prior; SYMPTOM: foreign body; SYMPTOM: foreign body; SYMPTOM: foreign body,5,False
+483,SYMPTOM: contraction; SYMPTOM: contracting; SYMPTOM: discomfort; SYMPTOM: nio; SYMPTOM: contraction; DATE: 37,6,False
+1885,SYMPTOM: Seizure; SYMPTOM: shu; SYMPTOM: scoliosis; SYMPTOM: multiple contractures; SYMPTOM: seizures; DATE: years; SYMPTOM: facial twitching; SYMPTOM: seizure; SYMPTOM: headache; DATE: 36; DATE: s; MEDICATION: esthesia; SYMPTOM: flu; DATE: 5; DATE: years; DIAGNOSIS: Hydroce; DATE: 4 months of age,17,False
+759,SYMPTOM: swelling; SYMPTOM: focal collection; SYMPTOM: Abnormal appearing,3,False
+1118,SYMPTOM: tan,1,False
+1322,MEDICATION: Alcohol; SYMPTOM: complications; MEDICATION: IN; MEDICATION: ATE; MEDICATION: Methyl Prednisolone; MEDICATION: Ketorolac; MEDICATION: Bu; MEDICATION: pi; MEDICATION: vacaine; SYMPTOM: pain,10,False
+745,SYMPTOM: hem; DIAGNOSIS: ut; SYMPTOM: meta; MEDICATION: li; MEDICATION: sin; MEDICATION: op; MEDICATION: do; MEDICATION: x; MEDICATION: orubicin; MEDICATION: li; MEDICATION: sin; MEDICATION: opril; MEDICATION: met; MEDICATION: oprolol; MEDICATION: TZ; DIAGNOSIS: renal problems; SYMPTOM: an; SYMPTOM: emia; SYMPTOM: shortness of; SYMPTOM: no; SYMPTOM: hem; SYMPTOM: su; SYMPTOM: pp; SYMPTOM: le,24,True
+627,SYMPTOM: Con; SYMPTOM: tus; SYMPTOM: ion; SYMPTOM: con; SYMPTOM: Con; SYMPTOM: tus; SYMPTOM: ion; SYMPTOM: con; SYMPTOM: tus; SYMPTOM: ion; SYMPTOM: stable; SYMPTOM: headache; SYMPTOM: con; SYMPTOM: bleed; SYMPTOM: con; SYMPTOM: tus; SYMPTOM: ion; SYMPTOM: stable; SYMPTOM: headache; DATE: 11/6/2008; SYMPTOM: headache; MEDICATION: Ty; MEDICATION: lenol,23,False
+653,MEDICATION: Z; MEDICATION: yrtec; MEDICATION: hydrocodone; SYMPTOM: pain; SYMPTOM: LE; DIAGNOSIS: back; SYMPTOM: pain; SYMPTOM: radiating symptoms; SYMPTOM: pain; SYMPTOM: spasm; SYMPTOM: spasm; SYMPTOM: pain; MEDICATION: Lid; SYMPTOM: symptoms,14,True
+416,SYMPTOM: tear; SYMPTOM: tear; SYMPTOM: thick; SYMPTOM: ening; SYMPTOM: tear,5,False
+1512,SYMPTOM: harden,1,False
+149,SYMPTOM: d; SYMPTOM: yspnea; DATE: January 31st; SYMPTOM: bradycardia; SYMPTOM: us; SYMPTOM: bradycardia; SYMPTOM: fasting state; MEDICATION: sedation; MEDICATION: fen; MEDICATION: lid,10,False
+352,SYMPTOM: pain; SYMPTOM: e; SYMPTOM: ff; SYMPTOM: usion; SYMPTOM: downward spurring,5,False
+1237,SYMPTOM: lesions; SYMPTOM: les; SYMPTOM: ion; SYMPTOM: lesions; SYMPTOM: symptoms; SYMPTOM: ffocating feeling; DIAGNOSIS: p; SYMPTOM: nodule; SYMPTOM: les; SYMPTOM: les; SYMPTOM: ion; SYMPTOM: les; SYMPTOM: ion; SYMPTOM: Neopl; DIAGNOSIS: as; SYMPTOM: m; SYMPTOM: nausea; DATE: September,18,True
+1773,SYMPTOM: Falls; SYMPTOM: anxious; SYMPTOM: depressed; SYMPTOM: pain; SYMPTOM: loss; SYMPTOM: consciousness; SYMPTOM: tripped; SYMPTOM: anxiety; MEDICATION: medications; SYMPTOM: decline; SYMPTOM: ec; SYMPTOM: is,12,True
+1376,DIAGNOSIS: cho; DIAGNOSIS: le,2,False
+14,DIAGNOSIS: p; SYMPTOM: fi; SYMPTOM: bro; SYMPTOM: respiratory depression; SYMPTOM: discomfort; SYMPTOM: hydro; SYMPTOM: hydro; DIAGNOSIS: at; DATE: /2008; DIAGNOSIS: cardiac arrest,10,False
