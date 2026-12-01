@@ -1,6 +1,6 @@
 # Auditing machine unlearning in clinical NLP: code, results, and materials
 
-Code and results for the paper *Auditing Machine Unlearning in Clinical NLP: Re-Identification Risk and Output Leakage* (N. Khodeir, H. Ibrahim; Electronics Research Institute, Egypt).
+Code and results for the paper *Auditing Machine Unlearning in Clinical NLP: Re-Identification Risk and Output Leakage* (N. Khodeir, H. I. Ahmed; Electronics Research Institute, Egypt).
 
 The study injects 100 synthetic canary patients (33 high-, 33 moderate-, 34 low-salience) into a 2,000-document sample of public de-identified transcription reports, fine-tunes a Bio_ClinicalBERT named-entity tagger, and audits four unlearning methods (SISA, gradient ascent, influence functions, knowledge distillation) against a matched retraining reference, with placebo, ordinary-update and no-deletion controls.
 
@@ -12,7 +12,7 @@ The study injects 100 synthetic canary patients (33 high-, 33 moderate-, 34 low-
 | `scripts/` | Analysis and figure scripts, plus `revision_cells_added_during_runs.py` (cells added while the revision experiments were run: seed robustness, cost table, context gap for corrected influence functions, `DistillationTrainer`). Scripts read from `../results/`; run them from inside `scripts/`. |
 | `results/` | Every result file behind the paper's tables and figures (see mapping below). |
 | `canaries/` | `canary_ids_tiers.csv`: document IDs and salience tiers of the 100 canaries. |
-| `annotation/` | Manual-annotation workbook and the automatic labels it will be compared with. |
+| `annotation/` | `auto_labels_reference.csv`: the automatic (weak) labels used as training targets. The manual-annotation workbook contains MTSamples text and is therefore not distributed here. |
 
 ## Data
 
@@ -48,8 +48,9 @@ Python libraries: `transformers`, `datasets`, `evaluate`, `seqeval`, `torch`, `p
 - **Exposure metric.** The exposure probe failed its positive-control validation (`exposure_validation.csv`) and is reported as uninformative about memorization.
 - **Seeds.** The additional seeds are 1 and 2 (ten canaries each). A third additional seed was started but its results were not saved and are not reported.
 - **Probe sets.** The 31-document probe set for leak rank is sampled once per session; leak ranks are comparable within a session, not across sessions.
-- **Annotation.** `annotation/annotation_sheet_for_annotators.xlsx` is the manual-validation workbook. It has not yet been annotated; results will be added when complete.
+- **Annotation.** The labels are automatic (weak supervision); no manual validation is reported in the paper. The weak DATE labels are mostly durations and relative expressions, which is why DATE F1 is 0 (Table 11). `scripts/eval_variants_colab.py` computes alternative F1 variants for the baseline tagger.
+- **Legacy code.** `01_main_pipeline.ipynb` (Section 9a, `run_influence_function`) contains the original influence-function implementation with the wrong update sign. It is kept only so that the n = 24 results in Table 14 can be traced. Do not reuse it; use `run_influence_function_fixed` (notebook 02).
 
 ## License and citation
 
-Code: MIT License (see `LICENSE`). Results files: CC BY 4.0. Please cite the paper once published; a DOI will be added here after archiving on Zenodo.
+Code: MIT License (see `LICENSE`). Results files: CC BY 4.0. Please cite the paper once published; the archived version of this repository is on Zenodo (DOI to be added here once assigned).

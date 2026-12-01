@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or results, please cite the paper and this archive."
+title: "Code and results for: Auditing Machine Unlearning in Clinical NLP: Re-Identification Risk and Output Leakage"
+authors:
+  - family-names: Khodeir
+    given-names: Nabila
+    affiliation: "Electronics Research Institute, Cairo, Egypt"
+  - family-names: Ahmed
+    given-names: "Hassan I."
+    affiliation: "Electronics Research Institute, Cairo, Egypt"
+license: MIT
